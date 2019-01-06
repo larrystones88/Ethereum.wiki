@@ -1,3 +1,17 @@
+
+==================================================================================
+Leis-Air:browser-solidity-gh-pages leilei$ npm install solc
+npm WARN saveError ENOENT: no such file or directory, open '/Users/leilei/package.json'
+npm WARN enoent ENOENT: no such file or directory, open '/Users/leilei/package.json'
+npm WARN leilei No description
+npm WARN leilei No repository field.
+npm WARN leilei No README data
+npm WARN leilei No license field.
+
++ solc@0.5.2
+updated 1 package and audited 141277 packages in 3.953s
+found 0 vulnerabilities
+==============================================================
 > node install
 
 [fsevents] Success: "/usr/local/lib/node_modules/solidity-repl/node_modules/fsevents/lib/binding/Release/node-v64-darwin-x64/fse.node" already installed
