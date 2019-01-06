@@ -1,4 +1,5 @@
 npm init
+brew install wget 
 npm install
 ==================================================================================
 Leis-Air:browser-solidity-gh-pages leilei$ npm install solc
